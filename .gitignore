@@ -8,3 +8,7 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# tracked snapshot of scraped results
+!data/
+!data/*.csv

@@ -47,6 +47,9 @@ Live jobs: 406  |  ID range: 12444..21039  ->  jobs.csv
 
 `jobs.csv` columns: `job_id, title, url`.
 
+A sample of real output — a snapshot of all 406 currently-live postings — is checked
+in at [`data/bloomberg_live_jobs.csv`](data/bloomberg_live_jobs.csv).
+
 ## Usage
 
 ```bash

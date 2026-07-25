@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# scraper output
+*.csv
+
+# OS
+.DS_Store
